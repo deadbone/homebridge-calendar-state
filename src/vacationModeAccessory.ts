@@ -1,4 +1,4 @@
-import type { API, CharacteristicValue, Logging, PlatformAccessory, Service } from 'homebridge';
+import type { API, CharacteristicValue, Logging, PlatformAccessory, Service } from 'homebridge' with { 'resolution-mode': 'import' };
 
 export class VacationModeAccessory {
   private service: Service;

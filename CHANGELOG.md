@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8
+
+- Change the license for this and future releases from MIT to Apache-2.0.
+- Update development dependencies, including Homebridge 2.5.1, TypeScript 6, and ESLint 10.
+
 ## 0.1.7
 
 - Validate the plugin on Node.js 26 with Homebridge 2.5.0.

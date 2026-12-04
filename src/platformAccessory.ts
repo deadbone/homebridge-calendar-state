@@ -1,4 +1,4 @@
-import type { API, Logging, PlatformAccessory, Service } from 'homebridge';
+import type { API, Logging, PlatformAccessory, Service } from 'homebridge' with { 'resolution-mode': 'import' };
 
 import { evaluateCalendarState } from './calendar-state';
 import type { CalendarRuntimeState, CalendarStateConfig, StateDefinition } from './types';

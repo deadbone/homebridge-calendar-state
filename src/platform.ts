@@ -1,4 +1,4 @@
-import type { API, DynamicPlatformPlugin, Logging, PlatformAccessory, PlatformConfig } from 'homebridge';
+import type { API, DynamicPlatformPlugin, Logging, PlatformAccessory, PlatformConfig } from 'homebridge' with { 'resolution-mode': 'import' };
 
 import { buildStateDefinitions, ConfigValidationError, getMillisecondsUntilNextLocalMidnight, validateConfig } from './calendar-state';
 import { CalendarStateAccessory } from './platformAccessory';

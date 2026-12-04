@@ -1,5 +1,7 @@
 # Development
 
+Use Node.js 22.13 or later in the 22.x series for development, or use Node.js 24 or 26.
+
 ```sh
 npm install
 npm run build

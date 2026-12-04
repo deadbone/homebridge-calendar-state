@@ -1,4 +1,4 @@
-import type { API } from 'homebridge';
+import type { API } from 'homebridge' with { 'resolution-mode': 'import' };
 
 import { CalendarStatePlatform } from './platform';
 import { PLATFORM_NAME } from './settings';

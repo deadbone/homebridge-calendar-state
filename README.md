@@ -209,6 +209,8 @@ These ideas are documented for later discussion and are not implemented yet:
 
 ## Development
 
+Use Node.js 22.13 or later in the 22.x series for development, or use Node.js 24 or 26.
+
 ```sh
 npm install
 npm run build
@@ -306,7 +308,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Apache-2.0. See [LICENSE](LICENSE).
 
 ---
 
@@ -486,7 +488,7 @@ Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
-MIT. Voir [LICENSE](LICENSE).
+Apache-2.0. Voir [LICENSE](LICENSE).
 
 ---
 
