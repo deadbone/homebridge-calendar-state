@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 (beta)
+
+- Update ESLint to 10.17.0, typescript-eslint to 8.76.0, @types/node to 24.19.5 and rimraf to 6.1.5. Update Prettier to 3.10.3.
+
 ## 0.1.8
 
 - Change the license for this and future releases from MIT to Apache-2.0.
