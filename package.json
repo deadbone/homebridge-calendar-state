@@ -1,7 +1,7 @@
 {
   "name": "homebridge-calendar-state",
   "displayName": "Homebridge Calendar State",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Configurable calendar state sensors for Homebridge and HomeKit.",
   "license": "Apache-2.0",
   "author": "Thierry Lubrez",
