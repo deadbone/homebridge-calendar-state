@@ -8,7 +8,7 @@
 
 It creates read-only virtual sensor accessories for weekend, weekday, day off, working day, work from home day, office day, each weekday, seasons, first/last day of month, and named special dates. It also exposes an optional `Vacation Mode` switch that can temporarily force day-off behavior from HomeKit.
 
-> Current stable line: `0.1.x`. This plugin is Verified by Homebridge.
+> This plugin is Verified by Homebridge.
 
 ## Documentation
 
@@ -22,8 +22,7 @@ Detailed documentation is available in the repository wiki:
 
 ## Compatibility
 
-- Homebridge: `^1.8.0 || ^2.0.0`
-- Node.js: `^22.12.0 || ^24.0.0 || ^26.0.0`. Node.js 26 requires Homebridge 2.5.0 or later.
+- Check `engines` in [`package.json`](https://github.com/deadbone/homebridge-calendar-state/blob/main/package.json) for supported Homebridge and Node.js releases. Use a Node.js release supported by your Homebridge installation.
 - Plugin type: dynamic platform
 - Module format: CommonJS
 - Network behavior: local rule evaluation only, with no calendar fetching or telemetry
@@ -209,7 +208,7 @@ These ideas are documented for later discussion and are not implemented yet:
 
 ## Development
 
-Use Node.js 22.13 or later in the 22.x series for development, or use Node.js 24 or 26.
+For development, choose a Node.js release supported by both the plugin and ESLint.
 
 ```sh
 npm install
@@ -263,12 +262,6 @@ Publishing is automated through GitHub Actions Trusted Publishing. Do not create
    <next-patch>-beta.pr.<PR_NUMBER>.<RUN_NUMBER>.<RUN_ATTEMPT>
    ```
 
-   Example install:
-
-   ```sh
-   npm install -g homebridge-calendar-state@0.1.1-beta.pr.2.5.1
-   ```
-
    Beta publication only runs for PRs whose branch is inside `deadbone/homebridge-calendar-state`, not forks. The beta workflow must already exist in `main` or in the PR branch before a PR can publish its own beta.
 
 7. Merge the PR into `main` when ready. The same workflow validates the merged project, runs `npm version patch -m "chore: release v%s [skip ci]"`, pushes the release commit and tag, publishes the stable package with the default npm `latest` tag, and creates the latest GitHub Release with generated notes.
@@ -308,7 +301,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE).
+Apache License. See [LICENSE](LICENSE).
 
 ---
 
@@ -318,7 +311,7 @@ Apache-2.0. See [LICENSE](LICENSE).
 
 Il crée des accessoires virtuels de type capteur en lecture seule pour week-end, jour de semaine, jour off, jour travaillé, télétravail, bureau, chaque jour de la semaine, saisons, premier/dernier jour du mois, et dates spéciales nommées. Il expose aussi un switch optionnel `Vacation Mode` pour forcer temporairement le comportement jour off depuis HomeKit.
 
-> Ligne stable actuelle : `0.1.x`. Ce plugin est validé Homebridge.
+> Ce plugin est validé par Homebridge.
 
 ## Documentation
 
@@ -332,8 +325,7 @@ La documentation detaillee est disponible dans le wiki du depot :
 
 ## Compatibilité
 
-- Homebridge : `^1.8.0 || ^2.0.0`
-- Node.js : `^22.12.0 || ^24.0.0 || ^26.0.0`. Node.js 26 nécessite Homebridge 2.5.0 ou une version ultérieure.
+- Consultez `engines` dans [`package.json`](https://github.com/deadbone/homebridge-calendar-state/blob/main/package.json) pour connaître les versions de Homebridge et de Node.js prises en charge. Choisissez une version de Node.js compatible avec votre installation Homebridge.
 - Type de plugin : plateforme dynamique
 - Format de module : CommonJS
 - Comportement réseau : évaluation locale des règles uniquement, sans récupération de calendrier ni télémétrie
@@ -488,7 +480,7 @@ Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
-Apache-2.0. Voir [LICENSE](LICENSE).
+Licence Apache. Voir [LICENSE](LICENSE).
 
 ---
 

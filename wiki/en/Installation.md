@@ -2,8 +2,7 @@
 
 # Compatibility
 
-- Homebridge: `^1.8.0 || ^2.0.0`
-- Node.js: `^22.12.0 || ^24.0.0 || ^26.0.0`. Node.js 26 requires Homebridge 2.5.0 or later.
+- Check `engines` in [`package.json`](https://github.com/deadbone/homebridge-calendar-state/blob/main/package.json) for supported Homebridge and Node.js releases. Use a Node.js release supported by your Homebridge installation.
 - Plugin type: dynamic platform
 - Module format: CommonJS
 

@@ -1,6 +1,6 @@
 # Développement
 
-Pour le développement, utilisez Node.js 22.13 ou une version ultérieure de la branche 22.x, ou utilisez Node.js 24 ou 26.
+Pour le développement, choisissez une version de Node.js compatible avec le plugin et ESLint.
 
 ```sh
 npm install

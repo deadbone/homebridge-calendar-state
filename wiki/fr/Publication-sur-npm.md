@@ -33,12 +33,6 @@ Les versions beta exactes utilisent :
 <next-patch>-beta.pr.<PR_NUMBER>.<RUN_NUMBER>.<RUN_ATTEMPT>
 ```
 
-Exemple :
-
-```sh
-npm install -g homebridge-calendar-state@0.1.1-beta.pr.2.5.1
-```
-
 La publication beta ne s'exécute que pour les PR dont la branche est dans `deadbone/homebridge-calendar-state`, pas pour les forks. Le workflow doit deja exister dans `main` ou dans la branche de la PR avant qu'une PR puisse publier sa propre beta.
 
 Quand la PR est mergée dans `main`, le workflow valide le projet fusionné, exécute `npm version patch -m "chore: release v%s [skip ci]"`, pousse le commit de release et le tag, publie la version stable avec le tag npm `latest` par défaut, puis crée la GitHub Release latest avec les notes générées.
