@@ -1,7 +1,7 @@
 {
   "name": "homebridge-calendar-state",
   "displayName": "Homebridge Calendar State",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Configurable calendar state sensors for Homebridge and HomeKit.",
   "license": "Apache-2.0",
   "author": "deadbone",
@@ -15,6 +15,7 @@
   },
   "keywords": [
     "homebridge-plugin",
+    "supports-hap",
     "homebridge",
     "calendar",
     "homekit",
